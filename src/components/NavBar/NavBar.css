@@ -1,0 +1,24 @@
+:root[data-bs-theme="light"] .navbar
+{
+    background-color: var(--second-light);
+}
+
+:root[data-bs-theme="dark"] .navbar
+{
+    background-color: var(--second-dark);
+}
+
+:root[lang="ar"] .navbar
+{
+    direction: rtl;
+}
+
+:root[lang="en"] .settings-dropdown-menu.show
+{
+    inset: 32px 0 auto auto;
+}
+
+:root[lang="ar"] .settings-dropdown-menu.show
+{
+    inset: 32px auto auto 8px;
+}

@@ -1,0 +1,17 @@
+:root[data-bs-theme="light"] .prayer
+{
+    background-color: var(--second-light);
+}
+
+:root[data-bs-theme="dark"] .prayer
+{
+    background-color: var(--second-dark);
+}
+
+.upcoming-prayer
+{
+    background-image: url('../../assets/images/active.jpg');
+    background-size: cover;
+    color: #fff;
+    transform: scale(1.25);
+}

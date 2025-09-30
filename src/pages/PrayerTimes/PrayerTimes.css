@@ -1,0 +1,6 @@
+:root[lang="ar"] .prayers-meta,
+:root[lang="ar"] .prayers,
+:root[lang="ar"] .prayers-search
+{
+    direction: rtl;
+}

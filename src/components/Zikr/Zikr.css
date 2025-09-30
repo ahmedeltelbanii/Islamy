@@ -1,0 +1,28 @@
+.zikr
+{
+    background-color: var(--second-light);
+}
+
+:root[data-bs-theme="dark"] .zikr
+{
+    background: var(--second-dark);
+}
+
+.zikr-data
+{
+    width: 80%;
+    direction : rtl;
+    font-family: "AmiriQuran-Regular";
+}
+
+.zikr .zikr-count
+{
+    font-family: "DS-DIGIT";
+    width: 120px;
+}
+
+.reset-btn
+{
+    bottom: 5px;
+    cursor: pointer;
+}

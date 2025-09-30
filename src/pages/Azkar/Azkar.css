@@ -1,0 +1,26 @@
+.azkar-types
+{
+    background: var(--second-light);
+}
+
+:root[lang="ar"] .azkar-types
+{
+    direction: rtl;
+}
+
+:root[data-bs-theme="dark"] .azkar-types
+{
+    background: var(--second-dark);
+}
+
+.zikr-fadl
+{
+    background-color: var(--second-light);
+    font-family: "AmiriQuran-Regular";
+    direction : rtl;
+}
+
+:root[data-bs-theme="dark"] .zikr-fadl
+{
+    background-color: var(--second-dark);
+}
